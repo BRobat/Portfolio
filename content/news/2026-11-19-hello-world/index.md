@@ -2,14 +2,10 @@
 # Remove `draft: true` (or set it to false) to publish. Drafts only show with `npm start`.
 draft: false
 # Related projects (folder names in content/projects). Delete the line if none.
-project: [sols]
 ---
 
 # Hello world
 
-Yes, I've finally made this step and have written my first post here.
+Hello to actually writing here. It's been years since I've firstly came to the idea that I want to write blog of some sort. Everyday I came up with some idea that I think to myself "it would be nice to share that with some people". But my introvert nature made me keeping such things to myself or share it with only my closest friends.
 
-## Much has been done
-I've done a lot of side projects since I've launched this site. Many of which aren't recorded still.
-
-
+Today marks the day I'll hopefully break that pattern.
