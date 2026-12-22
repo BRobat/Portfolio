@@ -1,35 +1,13 @@
-@if (showNavbar) {
-<div class="header">
-    <div>
-        <div>
-            Bart Robat.
-        </div>
-        <a class="button" routerLink="/projects" routerLinkActive="button-activated">
-            Projects
-        </a>
-
-        <a class="button" routerLink="/news" routerLinkActive="button-activated">
-            News
-        </a>
-
-        <a class="button" routerLink="/about" routerLinkActive="button-activated">
-            About
-        </a>
-
-        <a class="button" routerLink="/contact" routerLinkActive="button-activated">
-            Contact
-        </a>
-    </div>
-    <div>
-        <div class="button" (click)="toggleNavbar()">
-            X
-        </div>
-    </div>
-</div>
-} @else {
-<div class="small-header">
-    <div (click)="toggleNavbar()">
-        X
-    </div>
-</div>
-}
+<nav class="bar glass rim" aria-label="Main">
+  @for (link of links; track link.path) {
+    <a
+      class="link"
+      [routerLink]="link.path"
+      routerLinkActive
+      #rla="routerLinkActive"
+      [class.active]="rla.isActive || (link.path === '/projects' && atRoot())"
+      [attr.aria-current]="rla.isActive || (link.path === '/projects' && atRoot()) ? 'page' : null"
+      >{{ link.label }}</a
+    >
+  }
+</nav>

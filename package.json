@@ -11,7 +11,8 @@
     "prewatch": "node scripts/build-content.mjs --drafts",
     "watch": "ng build --watch --configuration development",
     "pretest": "node scripts/build-content.mjs",
-    "test": "node --test scripts/build-content.test.mjs && ng test"
+    "test": "node --test scripts/build-content.test.mjs && ng test",
+    "deploy": "npm run build && firebase deploy --only hosting"
   },
   "private": true,
   "dependencies": {
@@ -42,6 +43,7 @@
     "karma-jasmine": "~5.1.0",
     "karma-jasmine-html-reporter": "~2.0.0",
     "marked": "^18.2.1",
+    "sharp": "^0.35.5",
     "typescript": "~5.9.3",
     "yaml": "^2.9.1"
   }
