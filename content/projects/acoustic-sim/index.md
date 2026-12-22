@@ -2,7 +2,7 @@
 # Draft until cover.png is added. Then add the image below and remove this line.
 draft: true
 pinned: true
-order: 4
+order: 2
 ---
 
 # Acoustic sim
