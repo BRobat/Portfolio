@@ -1,6 +1,6 @@
 ---
 pinned: true
-order: 5
+order: 7
 iframe: https://galaxy-sim.web.app/
 ---
 
